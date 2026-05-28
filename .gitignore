@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Pipeline data — contains scraped seller PII, keep out of git
+leads.json
+approved.json
+sent_log.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / editor
+node_modules/
+.DS_Store
